@@ -38,4 +38,4 @@ Callers had to know about httpx internals to handle chat failures. Wrapping them
 
 - Engine runs via `PYTHONPATH=${CLAUDE_PLUGIN_ROOT}/engine/src` (no installation).
 - `claude_subagent` and `notebooklm_mcp` adapters deferred to a future version.
-- Migrated from `~/Desktop/daily-pulse-orchestrated-loop-kit/`. Kit-Repo bleibt 30 Tage als Backup.
+- Migrated from an earlier local kit. Kit-Repo bleibt 30 Tage als Backup.

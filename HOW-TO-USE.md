@@ -21,7 +21,7 @@ Stellt einen wiederholbaren 4-Rollen-Loop (Orchestrator/Researcher/Builder/Judge
 ## Installation
 
 ```powershell
-claude plugin install C:/Users/domes/Desktop/Claude-Plugins-Skills/orchestrated-loop --scope user
+claude plugin install <path-to-your-clone>/orchestrated-loop --scope user
 ```
 
 ## Erste Schritte
@@ -33,7 +33,7 @@ claude plugin install C:/Users/domes/Desktop/Claude-Plugins-Skills/orchestrated-
 ## Demo (offline)
 
 ```powershell
-cd C:/Users/domes/Desktop/Claude-Plugins-Skills/orchestrated-loop
+cd <path-to-your-clone>/orchestrated-loop
 $env:PYTHONPATH = "$PWD\engine\src"
 python engine/scripts/run_demo.py
 # Erwartet: state-Dateien erzeugt, RESULTS.json mit overall >= 0.85

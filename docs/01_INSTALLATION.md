@@ -11,7 +11,7 @@
 ## Plugin installieren
 
 ```powershell
-claude plugin install C:/Users/domes/Desktop/Claude-Plugins-Skills/orchestrated-loop --scope user
+claude plugin install <path-to-your-clone>/orchestrated-loop --scope user
 ```
 
 ## Engine läuft ohne Installation
@@ -21,7 +21,7 @@ Die Engine wird per `PYTHONPATH` aus dem Plugin-Verzeichnis geladen. Kein `pip i
 ## Verifikation
 
 ```powershell
-cd C:/Users/domes/Desktop/Claude-Plugins-Skills/orchestrated-loop
+cd <path-to-your-clone>/orchestrated-loop
 $env:PYTHONPATH = "$PWD/engine/src"
 python engine/scripts/verify_local.py
 ```

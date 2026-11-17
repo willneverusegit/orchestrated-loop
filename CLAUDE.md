@@ -5,7 +5,7 @@
 ## Vorrangregel
 
 1. Globale `~/.claude/CLAUDE.md`
-2. `SESSION-WORKFLOW.md` auf dem Desktop
+2. die eigene Session-Workflow-Notiz
 3. **Diese Datei**
 4. Projektspezifische CLAUDE.md im Zielprojekt
 
